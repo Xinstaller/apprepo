@@ -1,4 +1,4 @@
 Name: Inno Setup
 Description: A Free installer making tool
-Flags: /VERYSILENT /NORESTART
+Flags: /VERYSILENT
 Executable:innosetup-6.7.1.exe
